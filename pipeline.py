@@ -3,7 +3,11 @@ import pandas as pd
 import numpy as np
 
 # Raw messy dataset URL (Netflix Movies and TV Shows)
-DATA_URL = "https://githubusercontent.com"
+DATA_URL = (
+    "https://raw.githubusercontent.com/"
+    "prasertcbs/basic-dataset/master/netflix_titles.csv"
+)
+
 DB_PATH = "netflix.db"
 PARQUET_PATH = "netflix_clean.parquet"
 
